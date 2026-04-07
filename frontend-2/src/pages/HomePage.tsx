@@ -371,7 +371,7 @@ const HomePage: React.FC = () => {
               value={newQuestion.title}
               onChange={(e) => setNewQuestion({ ...newQuestion, title: e.target.value })}
               className="w-full px-3 py-2 border dark:border-gray-600 rounded-md bg-white dark:bg-gray-800 text-gray-900 dark:text-gray-100"
-              placeholder="What's your question?"
+              placeholder="What's your question??"
               required
               minLength={10}
             />
